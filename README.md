@@ -40,4 +40,4 @@ JavaScript features will be added in future updates to enhance interactivity and
 ## 📂 How to View
 1. Clone this repository  
    ```bash
-   git clone https://github.com/yourusername/tripadvisor-clone.git
+   https://github.com/I-Sharmilabanu/Trip-Advisor-Clone
