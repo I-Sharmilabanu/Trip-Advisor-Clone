@@ -1,8 +1,10 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: 'Poppins', sans-serif;
     
@@ -16,6 +18,7 @@ body {
     position: sticky;
     top: 0;
     background-color: white;
+    
     border-bottom: 1px solid white;
     z-index: 1;
 
@@ -243,7 +246,7 @@ span:hover {
 .footer__2__s1 select{
     border-radius: 20px;
     padding: 10px;
-
+    
 }
 
 @media screen and (max-width: 800px) 
@@ -293,20 +296,18 @@ span:hover {
     .footer__2 select {
         width: 80%;
     }
-}
-@media screen and(max-width: 700px)
-{
+}@media screen and (max-width:700px){
     body{
-        font-size:10px;
+        font-size: 10px;
     }
 }
-    
 
-@media screen and(max-width: 700px) {
+
+@media screen and (max-width: 700px) {
     .navbar__2 input,
     .navbar__2 button
      {
-        
+    
         padding: 8px 10px;
     }
 
@@ -314,13 +315,7 @@ span:hover {
     .place__card img {
         height: 180px;
     }
+
+    
 }
-
-
-
-
-
-
-
-
 
