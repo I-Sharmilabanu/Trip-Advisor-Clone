@@ -294,7 +294,7 @@ span:hover {
         width: 80%;
     }
 }
-@media screen and(max-width: 750px)
+@media screen and(max-width: 700px)
 {
     body{
         font-size:10px;
@@ -302,7 +302,7 @@ span:hover {
 }
     
 
-@media screen and(max-width: 750px) {
+@media screen and(max-width: 700px) {
     .navbar__2 input,
     .navbar__2 button
      {
@@ -315,6 +315,7 @@ span:hover {
         height: 180px;
     }
 }
+
 
 
 
